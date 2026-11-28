@@ -43,6 +43,7 @@ load(':1.98.1.bzl', manifest_1_98_1 = 'MANIFEST')
 load(':1.99.0.bzl', manifest_1_99_0 = 'MANIFEST')
 load(':1.99.1.bzl', manifest_1_99_1 = 'MANIFEST')
 load(':1.100.0.bzl', manifest_1_100_0 = 'MANIFEST')
+load(':1.100.1.bzl', manifest_1_100_1 = 'MANIFEST')
 INDEX = struct(**{
 '1.71.0': manifest_1_71_0,
 '1.71.1': manifest_1_71_1,
@@ -89,5 +90,6 @@ INDEX = struct(**{
 '1.99.0': manifest_1_99_0,
 '1.99.1': manifest_1_99_1,
 '1.100.0': manifest_1_100_0,
-'latest': manifest_1_100_0,
+'1.100.1': manifest_1_100_1,
+'latest': manifest_1_100_1,
 })
