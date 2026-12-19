@@ -356,6 +356,7 @@ load('2026/2026-12-15.bzl', manifest_2026_12_15 = 'MANIFEST')
 load('2026/2026-12-16.bzl', manifest_2026_12_16 = 'MANIFEST')
 load('2026/2026-12-17.bzl', manifest_2026_12_17 = 'MANIFEST')
 load('2026/2026-12-18.bzl', manifest_2026_12_18 = 'MANIFEST')
+load('2026/2026-12-19.bzl', manifest_2026_12_19 = 'MANIFEST')
 INDEX = struct(**{
 '2025-12-25': manifest_2025_12_25,
 '2025-12-26': manifest_2025_12_26,
@@ -715,5 +716,6 @@ INDEX = struct(**{
 '2026-12-16': manifest_2026_12_16,
 '2026-12-17': manifest_2026_12_17,
 '2026-12-18': manifest_2026_12_18,
-'latest': manifest_2026_12_18,
+'2026-12-19': manifest_2026_12_19,
+'latest': manifest_2026_12_19,
 })
